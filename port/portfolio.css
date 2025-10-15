@@ -86,7 +86,7 @@ body {
   --------------------------------------------------- */ 
   background-image: 
     linear-gradient(rgba(255, 255, 255, 0.55), rgba(255, 255, 255, 0.75)), /* optional soft overlay for readability */
-    url("/Users/relyn/Desktop/Background/Home Office.png"); /* 🖼️ your image path */
+    url("/Users/relyn/Desktop/port/Home Office.png"); /* 🖼️ your image path */
 
   background-size: cover;
   background-position: center top;
