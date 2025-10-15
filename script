@@ -1,0 +1,38 @@
+document.addEventListener('DOMContentLoaded', () => {
+  const intro = document.getElementById('intro');
+  const btn = document.getElementById('viewPortfolio');
+  const hero = document.getElementById('hero');
+  const logo = document.querySelector('.logo');
+
+  // Safeguard: make sure elements exist
+  if (!intro || !btn || !hero || !logo) return;
+
+  // "View Portfolio" click
+  btn.addEventListener('click', (e) => {
+    e.preventDefault();
+    intro.classList.add('fade-out');
+
+    setTimeout(() => {
+      intro.style.display = 'none';
+      hero.classList.add('visible');
+      hero.scrollIntoView({ behavior: 'smooth' });
+    }, 700); // match fade timing
+  });
+
+  // Logo click = go back to intro
+  logo.addEventListener('click', (e) => {
+    e.preventDefault();
+    intro.style.display = 'flex';
+    setTimeout(() => {
+      intro.classList.remove('fade-out');
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+      hero.classList.remove('visible');
+    }, 10);
+  });
+
+  // If user refreshes at #hero, skip intro
+  if (window.location.hash === '#hero') {
+    intro.style.display = 'none';
+    hero.classList.add('visible');
+  }
+});

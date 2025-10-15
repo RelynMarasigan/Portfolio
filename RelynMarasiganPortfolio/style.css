@@ -1,0 +1,53 @@
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background: #f7f7f7;
+  color: #333;
+  margin: 0;
+}
+header {
+  background: hwb(211 14% 50%); /* red */
+  color: rgb(223, 220, 220);
+  text-align: center;
+  padding: 2rem;
+}
+h1 { margin-bottom: 0; }
+section { padding: 2rem; }
+.card {
+  background: white;
+  border-left: 5px solid #b41f24;
+  padding: 1rem;
+  margin-bottom: 1rem;
+  border-radius: 8px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+footer {
+  background: #555;
+  color: white;
+  text-align: center;
+  padding: 1rem;
+}
+.gallery {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  justify-content: center;
+}
+
+.gallery img {
+  width: 300px;
+  border-radius: 10px;
+  box-shadow: 0 3px 6px rgba(0,0,0,0.15);
+  transition: transform 0.2s;
+}
+
+.gallery img:hover {
+  transform: scale(1.05);
+}
+<section id="popshorts">
+  <h2>PopShorts Platform (Launching 2026)</h2>
+  <p>
+    I am part of the development team building a new campaign management platform, similar to CreatorIQ. 
+    My role includes front-end layout design, automation integration, and testing of AI-assisted reporting modules.
+  </p>
+  <p><em>Currently in the prototype phase — launching in 2026.</em></p>
+</section>
